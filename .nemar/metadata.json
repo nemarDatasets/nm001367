@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "An EEG Dataset of Neural Signatures in a Competitive Two-Player Game Encouraging Deceptive Behavior",
+  "description": "Raw EEG recordings from 24 participants playing an EEG-monitored competitive two-player card game designed to elicit authentic deceptive behavior. The dataset includes instructed truth, instructed lie, spontaneous truth and spontaneous lie conditions, recorded in both player and observer roles. It is a signal-identical BIDS conversion of the raw BrainVision recordings from the original figshare release.",
+  "methods_description": "EEG was recorded with a BrainVision system at 500 Hz, with 31 EEG channels and 1 EOG channel per recording. Pairs of participants played a competitive card game and swapped roles (player/observer) in a second session. Events come from the Stimulus markers in the BrainVision marker files. No preprocessing was applied.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "yiyu chen": {
       "orcid": "0000-0002-0617-4656"
@@ -12,6 +17,23 @@
       "orcid": "0000-0003-3397-0647"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "deception"
+    },
+    {
+      "term": "two-player game"
+    },
+    {
+      "term": "lie detection"
+    },
+    {
+      "term": "social interaction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.24760827.v3",
@@ -34,14 +56,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "An EEG Dataset of Neural Signatures in a Competitive Two-Player Game Encouraging Deceptive Behavior",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.95 GB (139 files)"
   ],
@@ -51,26 +70,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "A BIDS conversion of raw EEG recordings from 24 participants (12 pairs) playing a competitive two-player card game designed to elicit authentic deception. Each participant was recorded in both player and observer roles, with instructed and spontaneous truth and lie conditions. The 46 raw BrainVision recordings (500 Hz, 31 EEG channels and 1 EOG channel) are signal-identical to the source release.",
-  "methods_description": "EEG was recorded with BrainVision at 500 Hz from pairs of participants playing a competitive card game. Each recording has 32 channels (31 EEG and 1 EOG). Roles were swapped between two sessions. Events come from the Stimulus markers in the BrainVision marker files. No preprocessing was applied.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "deception"
-    },
-    {
-      "term": "two-player game"
-    },
-    {
-      "term": "lying"
-    },
-    {
-      "term": "hyperscanning"
-    }
-  ],
-  "source_hash": "7dbbe898a91d55a46031193211391caab132f12fe8a41e6f6d58c1d3c61335e1"
+  "source_hash": "31bea2034d201ca14b1906b1237bba06cbbfe2a71c6af7d5b15e57baf8abbdb5"
 }
