@@ -1,0 +1,11 @@
+{
+  "TaskName": "competitive two-player card game",
+  "TaskDescription": "EEG-monitored competitive, two-player card game designed to elicit authentic deception behavior (Chen et al., Sci Data 2024, doi:10.1038/s41597-024-03234-y): the player relays a card number to the observer under instructed truth, instructed lie, spontaneous truth and spontaneous lie conditions, and the observer judges truth or lie.",
+  "SamplingFrequency": 500.0,
+  "EEGChannelCount": 31,
+  "EOGChannelCount": 1,
+  "EEGReference": "n/a",
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "continuous",
+  "SoftwareFilters": "n/a"
+}

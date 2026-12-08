@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant label; one label per participant stated upstream."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds from recording start, from the BrainVision marker position."
+  },
+  "duration": {
+    "Description": "Event duration in seconds, from the BrainVision marker size."
+  },
+  "trial_type": {
+    "Description": "BrainVision marker code with whitespace removed; the verbatim marker text is in the brainvision_marker column.",
+    "Levels": {
+      "S10": "not documented upstream",
+      "S101": "not documented upstream",
+      "S102": "not documented upstream",
+      "S103": "not documented upstream",
+      "S104": "not documented upstream",
+      "S105": "not documented upstream",
+      "S106": "not documented upstream",
+      "S107": "not documented upstream",
+      "S108": "not documented upstream",
+      "S109": "not documented upstream",
+      "S11": "not documented upstream",
+      "S110": "not documented upstream",
+      "S111": "not documented upstream",
+      "S12": "not documented upstream",
+      "S120": "not documented upstream",
+      "S121": "not documented upstream",
+      "S13": "not documented upstream",
+      "S20": "not documented upstream",
+      "S21": "not documented upstream",
+      "S31": "not documented upstream",
+      "S32": "not documented upstream",
+      "S33": "not documented upstream",
+      "S40": "not documented upstream",
+      "S41": "not documented upstream",
+      "S51": "not documented upstream",
+      "S52": "not documented upstream",
+      "S53": "not documented upstream",
+      "S54": "not documented upstream",
+      "S55": "not documented upstream",
+      "S56": "not documented upstream",
+      "S61": "not documented upstream",
+      "S62": "not documented upstream",
+      "S63": "not documented upstream",
+      "S64": "not documented upstream",
+      "S65": "not documented upstream",
+      "S66": "not documented upstream",
+      "S71": "not documented upstream",
+      "S72": "not documented upstream",
+      "S90": "not documented upstream",
+      "S91": "not documented upstream",
+      "S92": "not documented upstream",
+      "S93": "not documented upstream"
+    }
+  },
+  "brainvision_marker": {
+    "Description": "Marker description exactly as recorded in the source BrainVision .vmrk file."
+  }
+}

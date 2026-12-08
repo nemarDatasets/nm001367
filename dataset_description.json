@@ -1,0 +1,25 @@
+{
+  "Name": "An EEG Dataset of Neural Signatures in a Competitive Two-Player Game Encouraging Deceptive Behavior",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "yiyu chen",
+    "Christian Wallraven",
+    "Siamac Fazli"
+  ],
+  "EthicsApprovals": [
+    "The experiment was conducted in accordance with the tenets of the Declaration of Helsinki and received IRB approval with the number KUIRB-2019-0043-01."
+  ],
+  "HowToAcknowledge": "Please cite the source dataset (doi:10.6084/m9.figshare.24760827.v3) and its data descriptor (doi:10.1038/s41597-024-03234-y).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-024-03234-y"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.24760827.v3",
+      "URL": "https://doi.org/10.6084/m9.figshare.24760827.v3"
+    }
+  ],
+  "Version": "1.0.1"
+}
