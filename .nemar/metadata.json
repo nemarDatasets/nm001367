@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "yiyu chen": {
+      "orcid": "0000-0002-0617-4656"
+    },
+    "Christian Wallraven": {
+      "orcid": "0000-0002-2604-9115"
+    },
+    "Siamac Fazli": {
+      "orcid": "0000-0003-3397-0647"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24760827.v3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03234-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001367",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001367",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "An EEG Dataset of Neural Signatures in a Competitive Two-Player Game Encouraging Deceptive Behavior",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.95 GB (139 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS conversion of raw EEG recordings from 24 participants (12 pairs) playing a competitive two-player card game designed to elicit authentic deception. Each participant was recorded in both player and observer roles, with instructed and spontaneous truth and lie conditions. The 46 raw BrainVision recordings (500 Hz, 31 EEG channels and 1 EOG channel) are signal-identical to the source release.",
+  "methods_description": "EEG was recorded with BrainVision at 500 Hz from pairs of participants playing a competitive card game. Each recording has 32 channels (31 EEG and 1 EOG). Roles were swapped between two sessions. Events come from the Stimulus markers in the BrainVision marker files. No preprocessing was applied.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "deception"
+    },
+    {
+      "term": "two-player game"
+    },
+    {
+      "term": "lying"
+    },
+    {
+      "term": "hyperscanning"
+    }
+  ],
+  "source_hash": "7dbbe898a91d55a46031193211391caab132f12fe8a41e6f6d58c1d3c61335e1"
+}
